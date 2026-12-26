@@ -1,32 +1,33 @@
+
 # 🧠 GovernaMente — Governança, inteligência e transformação em movimento
 
-\<p align="center">
-&#x20; \<img src="./assets/cover.jpeg" width="300" alt="Capa do podcast GovernaMente"/>
-\</p>
+<p align="center">
+  <img src="./assets/cover.jpeg" width="300" alt="Capa do podcast GovernaMente"/>
+</p>
 
-\<p align="center">
-&#x20; \*\*Um podcast sobre gestão, governança de TI e os desafios da transformação digital na era da inteligência artificial.\*\*
-\</p>
+<p align="center">
+  <strong>Um podcast sobre gestão, governança de TI e os desafios da transformação digital na era da inteligência artificial.</strong>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/DIO-Code_The_Future-28DA77?logo=youtube](https://img.shields.io/badge/DIO-Code_The_Future-28DA77?logo=youtube)" alt="DIO - Code The Future"/>
-&#x20; \<img src="[https://img.shields.io/badge/Podcast-GovernaMente-152B40](https://img.shields.io/badge/Podcast-GovernaMente-152B40)" alt="Podcast GovernaMente"/>
-&#x20; \<img src="[https://img.shields.io/badge/Produção-com_IA-7057FF](https://img.shields.io/badge/Produção-com_IA-7057FF)" alt="Produção com IA"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/DIO-Code_The_Future-28DA77?logo=youtube" alt="DIO - Code The Future"/>
+  <img src="https://img.shields.io/badge/Podcast-GovernaMente-152B40" alt="Podcast GovernaMente"/>
+  <img src="https://img.shields.io/badge/Produção-com_IA-7057FF" alt="Produção com IA"/>
+</p>
 
 ---
 
 ## 🎧 Ouça o episódio
 
-**Episódio 01 — Quem governa a inteligência artificial?**
+### Episódio 01 — Quem governa a inteligência artificial?
 
-\<p align="center">
-&#x20; \<img src="./assets/episode-01.jpeg" width="250" alt="Capa do episódio 01"/>
-\</p>
+<p align="center">
+  <img src="./assets/episode-01.jpeg" width="250" alt="Capa do episódio 01"/>
+</p>
 
-\<p align="center">
-&#x20; \<audio src="output/Podcast_Editado.MP3" controls title="GovernaMente - Episódio 01">\</audio>
-\</p>
+<p align="center">
+  🎙️ <a href="./output/Podcast_Editado.MP3"><strong>Ouvir episódio completo (MP3)</strong></a>
+</p>
 
 ---
 
@@ -82,8 +83,14 @@ Essa abordagem permitiu organizar o processo de produção e manter maior consis
 
 **Julio Lima**
 
-\<p>   \<a href="[https://github.com/juliolima777](https://github.com/juliolima777)">GitHub\</a>   \&nbsp;|\&nbsp;   \<a href="[https://linkedin.com/in/julio-lima-b0397979/](https://linkedin.com/in/julio-lima-b0397979/)">LinkedIn\</a>   \&nbsp;|\&nbsp;   \<a href="[https://www.instagram.com/juliolima01/](https://www.instagram.com/juliolima01/)">Instagram\</a> \</p>
+<p>
+  <a href="https://github.com/juliolima777">GitHub</a>
+  &nbsp;|&nbsp;
+  <a href="https://linkedin.com/in/julio-lima-b0397979/">LinkedIn</a>
+  &nbsp;|&nbsp;
+  <a href="https://www.instagram.com/juliolima01/">Instagram</a>
+</p>
 
 ---
 
-> ℹ️ **Nota:** Este projeto foi desenvolvido como parte do Bootcamp da DIO — "Criando um Podcast com IAs Generativas", utilizando ferramentas de inteligência artificial para apoiar as diferentes etapas do processo de produção.\</blockquote>
+> ℹ️ **Nota:** Este projeto foi desenvolvido como parte do Bootcamp da DIO — "Criando um Podcast com IAs Generativas", utilizando ferramentas de inteligência artificial para apoiar as diferentes etapas do processo de produção.
