@@ -1,12 +1,12 @@
 # 🧠 GovernaMente — Governança, inteligência e transformação em movimento
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="./assets/cover.jpeg" width="300" alt="Capa do podcast GovernaMente"/>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \*\*Um podcast sobre gestão, governança de TI e os desafios da transformação digital na era da inteligência artificial.\*\*
-\</p>
+</p>
 
 \<p align="center">
 &#x20; \<img src="[https://img.shields.io/badge/DIO-Code_The_Future-28DA77?logo=youtube](https://img.shields.io/badge/DIO-Code_The_Future-28DA77?logo=youtube)" alt="DIO - Code The Future"/>
@@ -20,13 +20,13 @@
 
 **Episódio 01 — Quem governa a inteligência artificial?**
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="./assets/episode-01.jpeg" width="250" alt="Capa do episódio 01"/>
-\</p>
+</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<audio src="output/Podcast_Editado.MP3" controls title="GovernaMente - Episódio 01">\</audio>
-\</p>
+</p>
 
 ---
 
