@@ -64,7 +64,7 @@ Utilizei uma esteira de prompts para gerar cada etapa do processo criativo.
     </a>
     &nbsp;|&nbsp;
     <a 
-        href="linkedin.com/in/julio-lima-b0397979/">
+        href="https://linkedin.com/in/julio-lima-b0397979/">
         LinkedIn
     </a>
     &nbsp;|&nbsp;
