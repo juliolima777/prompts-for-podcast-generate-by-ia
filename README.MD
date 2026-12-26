@@ -26,7 +26,7 @@
 </p>
 
 <p align="center">
-  🎙️ <a href="./output/Podcast_Editado.MP3"><strong>Ouvir episódio completo (MP3)</strong></a>
+  🎙️ <a href="./output/podcast_editado.MP3"><strong>Ouvir episódio completo (MP3)</strong></a>
 </p>
 
 ---
